@@ -1,0 +1,14 @@
+{
+  "source_commits": {
+    "scPerturBench": "63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77",
+    "scReliability_paper": "c4bba9eac088aad3e09f4e445f18aea5e82f4cc4"
+  },
+  "preprocessing": "unmodified public preData default parameters, then subset HVGs",
+  "reliability_classification": "unmodified max split-half and specificity/triage functions",
+  "repeats": 100,
+  "seed": 42,
+  "fixed_cell_count_curve": false,
+  "batch_aware": false,
+  "exact_published_data_reproduction": false,
+  "purpose": "descriptive reliability classification for split stratification and post hoc evaluation"
+}

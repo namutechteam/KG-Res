@@ -1,0 +1,73 @@
+cell_line: jurkat
+input_h5ad: data/processed/Nadig_Jurkat.h5ad
+node_genes_file: data/node_genes.json
+split_dir: data/splits/Jurkat
+batch_size: 512
+num_workers: 0
+model:
+  model_type: txpert
+  no_basal_model: false
+  no_pert_model: false
+  hidden_dim: 512
+  latent_dim: 64
+  dropout: 0.2
+  use_batch_norm: true
+  use_layer_norm: false
+  omit_cntr: false
+  mse_weight: 1
+  slow_benchmark: false
+  cntr_model:
+    model_type: mlp
+    rank: 16
+    decode_latent: false
+    use_batch_norm: true
+    use_layer_norm: false
+  pert_model:
+    model_type: exphormer
+    layer_type: exphormer_w_mpnn
+    num_layers: 4
+    hidden_dim: 128
+    skip: skip_cat
+    dropout: 0.1
+    num_heads: 2
+    concat: true
+    add_self_loops: true
+    expander_degree: 3
+    add_reverse_edges: true
+    use_edge_weight: false
+    use_struc_feat: false
+    pos_enc: none
+    union_edge_type: multihot
+    edge_feat_map_type: linear
+graph:
+  graph_cfg:
+    graph0:
+      graph_type: string
+      reduce2perts: true
+      norm_weights: true
+      mode: top_20
+    graph1:
+      graph_type: go
+      reduce2perts: true
+      norm_weights: false
+      mode: top_20
+train:
+  max_epochs: 200
+  lr: 0.001
+  weight_decay: 0.0
+  early_stopping_patience: 25
+  output_dir: runs/txpert/Jurkat_split4_seed0
+  monitor: val_pearson_delta
+  mode: max
+  min_delta: 0.0
+  check_val_every_n_epoch: 2
+  batch_size: 512
+  lr_scheduler:
+    type: plateau
+    factor: 0.5
+    patience: 10
+    min_lr: 1.0e-06
+    frequency: 2
+split_file: data/splits/Jurkat/split_4.json
+model_seed: 0
+device: cuda

@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "cell_line": "HepG2",
+  "split": 0,
+  "model_seed": 0,
+  "best_checkpoint": "runs/txpert/HepG2_split0_seed0/checkpoints/epochepoch=167.ckpt",
+  "best_val_pearson_delta": 0.3960537016391754,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 200,
+  "seconds_this_invocation": 3471.0304901599884
+}

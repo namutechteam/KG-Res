@@ -1,0 +1,36 @@
+{
+  "dataset": "Replogle K562 essential",
+  "source": "replogle_2022_k562_essential.h5ad",
+  "count_location": "X",
+  "input_shape": [
+    310385,
+    8563
+  ],
+  "output_shape": [
+    281242,
+    5000
+  ],
+  "stage_cell_counts": {
+    "valid_identity": 310385,
+    "min_genes200_and_gene_min_cells10": 310385,
+    "adaptive_mito_filter": 289838,
+    "perturbation_min50": 281242
+  },
+  "controls": 10324,
+  "perturbations": 1790,
+  "excluded_perturbations": 267,
+  "settings": {
+    "min_genes_per_cell": 200,
+    "min_cells_per_gene": 10,
+    "min_cells_per_perturbation": 50,
+    "perturbation_cell_cap": 0,
+    "control_cell_cap": 0,
+    "target_sum": 10000,
+    "hvg_requested": 5000,
+    "hvg_flavor": "scanpy default seurat",
+    "hvg_scope": "all retained cells",
+    "mito_rule": "retain pct_counts_mt<10; if <=50% pass 10, retain <15 instead",
+    "mito_source": "counts of MT-/mt- symbols in current gene matrix"
+  },
+  "scanpy_version": "1.11.1"
+}

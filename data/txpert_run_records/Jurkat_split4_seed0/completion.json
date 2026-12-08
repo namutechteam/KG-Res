@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "cell_line": "Jurkat",
+  "split": 4,
+  "model_seed": 0,
+  "best_checkpoint": "runs/txpert/Jurkat_split4_seed0/checkpoints/epochepoch=087.ckpt",
+  "best_val_pearson_delta": 0.3086039125919342,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 138,
+  "seconds_this_invocation": 9233.154369831085
+}

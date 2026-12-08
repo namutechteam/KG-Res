@@ -1,0 +1,16 @@
+# large or licensed files obtained separately (see README)
+data/raw/
+data/processed/
+data/reference_delta/
+data/txpert_predictions/
+third_party/
+*.h5ad
+*.npz
+*.ckpt
+# generated
+runs/
+results/intermediate/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,37 @@
+License for txpert_adapter/, data/txpert_run_records/, data/txpert_predictions/,
+data/reference_delta/ and data/kg/
+
+The MIT License of this repository does not apply to these five directories.
+
+The scripts in txpert_adapter/ import and subclass the public TxPert code
+(https://github.com/valence-labs/TxPert, commit
+08d82eea86746b044cf7531f4ec8c5f60e1cb73f), data/txpert_run_records/ holds
+the records of TxPert training runs, and data/txpert_predictions/ (distributed
+as txpert_predictions.tar.gz in the GitHub releases) holds the test predictions
+of the trained TxPert models. data/reference_delta/ (distributed as
+reference_delta.tar.gz in the GitHub releases) holds the measured response
+vectors, computed with the TxPert function cache_perturbation_means, and
+data/kg/ holds the one-hop neighbor lists, built from the TxPert graph files
+with the TxPert function build_graph; both were exported by
+txpert_adapter/export_reference_and_graph.py from public data (GEO GSE264667
+and scPerturb). They were created using TxPert and are
+Derivative Technology under the Recursion Pharmaceuticals, Inc. Non-Commercial
+End User License Agreement:
+https://github.com/valence-labs/TxPert/blob/08d82eea86746b044cf7531f4ec8c5f60e1cb73f/license.pdf
+
+As required by Section 7 of that Agreement, these files are made available
+only under terms equivalent to that Agreement, including its restriction to
+non-commercial research, academic and educational purposes and the
+restrictions in its Section 3. No additional or different terms apply.
+
+The TxPert code itself is not included. The TxPert model architecture and loss
+are used unchanged. Because the public TxPert repository provides no training
+code, these files add data loading, a training loop with a validation metric
+and learning-rate schedule, and export of predictions.
+
+We used the TxPert AI model, available from Recursion Pharmaceuticals, with
+software documentation at www.rxrx.ai, pursuant to Recursion Pharmaceuticals'
+licensing terms at
+https://github.com/valence-labs/TxPert/blob/08d82eea86746b044cf7531f4ec8c5f60e1cb73f/license.pdf.
+Under this license, Recursion Pharmaceuticals disclaims all representations and
+warranties with respect to such AI model.

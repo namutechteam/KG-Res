@@ -1,0 +1,7 @@
+{
+  "best_checkpoint": "runs/txpert/HepG2_split2_seed0/checkpoints/epochepoch=101.ckpt",
+  "best_val_pearson_delta": 0.4823357164859772,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 152
+}

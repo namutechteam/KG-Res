@@ -1,0 +1,11 @@
+{
+  "dataset": "Replogle RPE1",
+  "classified_perturbations": 1596,
+  "classes": {
+    "Unreliable": 717,
+    "Shared": 474,
+    "Specific": 405
+  },
+  "median_reliability": 0.5592978392368746,
+  "all_validations_passed": true
+}

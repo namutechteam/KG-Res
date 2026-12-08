@@ -1,0 +1,11 @@
+{
+  "dataset": "Replogle K562 essential",
+  "classified_perturbations": 1790,
+  "classes": {
+    "Unreliable": 1247,
+    "Specific": 520,
+    "Shared": 23
+  },
+  "median_reliability": 0.2802591103126987,
+  "all_validations_passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "Nadig HepG2",
+  "classified_perturbations": 488,
+  "classes": {
+    "Unreliable": 220,
+    "Specific": 137,
+    "Shared": 131
+  },
+  "median_reliability": 0.5869824051446959,
+  "all_validations_passed": true
+}

@@ -1,0 +1,7 @@
+{
+  "best_checkpoint": "runs/txpert/RPE1_split1_seed0/checkpoints/epochepoch=135.ckpt",
+  "best_val_pearson_delta": 0.4615077078342438,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 186
+}

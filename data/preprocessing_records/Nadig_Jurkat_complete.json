@@ -1,0 +1,11 @@
+{
+  "dataset": "Nadig Jurkat",
+  "classified_perturbations": 1768,
+  "classes": {
+    "Unreliable": 1263,
+    "Specific": 457,
+    "Shared": 48
+  },
+  "median_reliability": 0.2942520828105457,
+  "all_validations_passed": true
+}

@@ -1,0 +1,7 @@
+{
+  "best_checkpoint": "runs/txpert/Jurkat_split3_seed0/checkpoints/epochepoch=095.ckpt",
+  "best_val_pearson_delta": 0.3188614249229431,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 146
+}

@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "cell_line": "RPE1",
+  "split": 2,
+  "model_seed": 0,
+  "best_checkpoint": "runs/txpert/RPE1_split2_seed0/checkpoints/epochepoch=111.ckpt",
+  "best_val_pearson_delta": 0.44280749559402466,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 162,
+  "seconds_this_invocation": 11445.878849983215
+}

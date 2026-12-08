@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "cell_line": "K562",
+  "split": 1,
+  "model_seed": 0,
+  "best_checkpoint": "runs/txpert/K562_split1_seed0/checkpoints/epochepoch=133.ckpt",
+  "best_val_pearson_delta": 0.36077073216438293,
+  "selection_metric": "val_pearson_delta",
+  "selection_mode": "max",
+  "training_epochs": 184,
+  "seconds_this_invocation": 16058.135211467743
+}

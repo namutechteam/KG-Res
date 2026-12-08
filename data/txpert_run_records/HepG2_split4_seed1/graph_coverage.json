@@ -1,0 +1,47 @@
+{
+  "graph0": {
+    "nodes": 9873,
+    "edges": 189595,
+    "isolated_observed_perturbations": [
+      "ALDOA",
+      "C14orf178",
+      "CCDC130",
+      "CCDC144NL",
+      "CD3EAP",
+      "DDX27",
+      "EIF2B5",
+      "EIF4A3",
+      "ESPN",
+      "GARS",
+      "HARS",
+      "NARS",
+      "POLR1C",
+      "PRSS50",
+      "QARS",
+      "RPL10",
+      "RPL17",
+      "RPL35A",
+      "RPS27",
+      "RPS7",
+      "SRP72",
+      "SSBP3",
+      "TIMM23B",
+      "VARS"
+    ]
+  },
+  "graph1": {
+    "nodes": 9873,
+    "edges": 192859,
+    "isolated_observed_perturbations": [
+      "C14orf178",
+      "C7orf26",
+      "CCDC144NL",
+      "FAU",
+      "RBM14-RBM4",
+      "SEM1"
+    ]
+  },
+  "_configuration": {
+    "topology_sha256": "b43a14a03f2e2f933f4adbd7563fd0aa98ee84e508233239466eca94c149c41c"
+  }
+}
